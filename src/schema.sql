@@ -1,0 +1,8 @@
+DROP TABLE IF EXISTS feedback;
+CREATE TABLE IF NOT EXISTS feedback (
+  id INTEGER PRIMARY KEY AUTOINCREMENT,
+  raw_text TEXT,
+  sentiment TEXT,
+  summary TEXT,
+  created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);
